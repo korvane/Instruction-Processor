@@ -1,0 +1,27 @@
+library ieee;
+use ieee.std_logic_1164.all;
+use ieee.numeric_std.all;
+entity counter is
+port(
+<<complete>>
+q: out std_logic_vector(7 downto 0)
+);
+end entity counter;
+architecture moore of counter is
+signal d,int_q: integer range 0 to <<complete>>;
+begin
+-- next-state logic: saturating 8-bit binary counter (mod-256)
+-- working with integers: use numbers and inequalities
+d <= ≪complete≫
+-- register process
+-- synchronous reset
+process(≪complete≫)
+begin
+≪complete≫
+end process;
+-- output logic: instructor provided – do not modify this statement
+-- drive internal integer signal int_q to output port as voltages
+-- move internal integer to an 8-bit unsigned number line (clarify type)
+-- cast the unsigned number to an. 8-bit voltage std_logic_vector
+q <= std_logic_vector(to_unsigned(int_q,8));
+end architecture moore;
